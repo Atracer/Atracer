@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @Atracer
-- 👀 I’m interested in Machine learning algorithm, cloud computing, database managements. 
-- 🌱 I’m currently learning deep learning algorithm, data structures. 
-- 💞️ I’m looking to collaborate on any programs about machine learning, cloud computing using python, java, etc. 
-- 📫 How to reach me: jimingyu.work@gmail.com
+- 👀 I’m interested in Motion prediction and embodied intelligence. 
+- 🌱 I’m currently a PhD candidate at the School of Computer Science and Technology, Jilin University. 
+- 💞️ I’m looking to collaborate on any programs about agents and models using Python. 
+- 📫 How to reach me: jmyu24@mails.jlu.edu.cn
 
 <!---
 Atracer/Atracer is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
